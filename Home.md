@@ -13,7 +13,6 @@ API 명세서
    
   
 ## place
-* [`/place/register` - 차박 여행지 등록(장소 등록용)](차박여행지등록)
 * [`/place/list` - 차박 여행지 리스트 조회](여행지리스트조회)
 * [`/place/like` - 차박 여행지 찜 조회](찜조회)
 * [`/place/like` - 차박 여행지 좋아요](여행지좋아요관련)
@@ -31,4 +30,8 @@ API 명세서
 
 ## home
 * [`/home` - 홈 조회](홈조회)
+
+## register
+* [`/register/place` - 여행지 등록용](여행지등록용)
+* [`/register/category` - 카테고리 등록용](카테고리등록용)
 
