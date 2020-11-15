@@ -21,8 +21,8 @@ API 명세서
 * [`/place/detail/:placeIdx` - 차박 여행지 상세 조회](상세조회)
 
 ## review
-* [`/review/:placeIdx` - 차박 여행지 등록(장소 등록용)](차박여행지등록)
-* [`/review/like` - 차박 여행지 리스트 조회](리스트조회)
-* [`/review/like` - 차박 여행지 찜 조회](찜조회)
-* [`/review/` - 차박 여행지 좋아요](좋아요관련)
+* [`/review/:placeIdx` - 차박 여행지 리뷰 리스트 조회](리스트조회)
+* [`/review/like` - 리뷰 좋아요](좋아요관련)
+* [`/review/like` - 리뷰 좋아요 취소](좋아요취소관련)
+* [`/review/write` - 리뷰 작성](리뷰작성)
 
