@@ -20,7 +20,7 @@ API 명세서
 * [`/place/detail/:placeIdx` - 차박 여행지 상세 조회](상세조회)
 
 ## review
-* [`/review/:placeIdx` - 차박 여행지 리뷰 리스트 조회](리뷰리스트조회)
+* [`/review/:placeIdx?order={order}` - 차박 여행지 리뷰 리스트 조회](리뷰리스트조회)
 * [`/review/like` - 리뷰 좋아요](리뷰좋아요관련)
 * [`/review/like` - 리뷰 좋아요 취소](리뷰좋아요취소관련)
 * [`/review/write` - 리뷰 작성](리뷰작성)
