@@ -35,3 +35,6 @@ API 명세서
 * [`/register/place` - 여행지 등록용](여행지등록용)
 * [`/register/category` - 카테고리 등록용](카테고리등록용)
 
+## report
+* [`/report` - 사용자 여행지 제보용](사용자여행지제보용)
+
